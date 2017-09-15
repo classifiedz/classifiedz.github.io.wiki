@@ -1,10 +1,10 @@
 Meeting #1:
 
 Date: September 15th, 2017
-Attendance: Liyuan, Kevin, Brandon, Laurie, Neqqash
-Missing: Alexander, Rami
-Time for meeting: 3:08pm - 4:30pm
-Location: H813
+Attendance: Liyuan, Kevin, Brandon, Laurie, Neqqash  
+Missing: Alexander, Rami  
+Time for meeting: 3:08pm - 4:30pm  
+Location: H813  
 
 Discussion: 
 - introduction of each  team mate: Program (SOEN or COEN), year of study, experience with any languages
