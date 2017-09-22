@@ -26,10 +26,10 @@ All online discussions are done through Slack. The following is a summary of wha
 - Tutorial was sent on how to install laravel on MAC
 - "Link" on the website was suggested to be substituted by "Sign in" and "Sign up" or a "Sign up" in which an "Already a member" is linked to a page for "Sign in" and vice versa
 - Branch was created for frontend + backend
-   - The following was advised for the front end team:
-      -so any html files should now be under /resources/views directory
-      -html files should now have the extension .blade.php instead of .html
-      -any assets such as css, js files, fonts, images are under the /public folder
+   - The following was advised for the front end team:  
+      -so any html files should now be under /resources/views directory  
+      -html files should now have the extension .blade.php instead of .html  
+      -any assets such as css, js files, fonts, images are under the /public folder  
       -to create new routes e.g classifiedz.xyz/about, you'd have to add a new route in /routes/web.php with '/about' as 
        the first parameter. return statement should be  'return view('anyAppropriateName');'.You would then need to create 
        anyAppropriateName.blade.php which will contain all the html stuff 
