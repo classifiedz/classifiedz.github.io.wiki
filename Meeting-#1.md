@@ -1,8 +1,8 @@
 Meeting #1:
 
 Date: September 15th, 2017
-Attendance: Liyuan, Kevin, Brandon, Laurie, Neqqash  
-Missing: Alexander, Rami  
+Attendance: Liyuan, Kevin, Brandon, Laurie, Neqqash, Rami (Skype) 
+Missing: Alexander (Dropped the course)  
 Time for meeting: 3:08pm - 4:30pm  
 Location: H813  
 
