@@ -1,9 +1,13 @@
 **Meeting #2**
 
-**Date:** September 20, 2017
-**Time:** 11:25am - 12:06pm
-**Attendance:** Kevin, Zhang, Laurie, Neqqash, Brandon, Yvon, Han, Rami
-**Location:** H431
+**Date:** September 20, 2017  
+ 
+**Time:** 11:25am - 12:06pm  
+
+**Attendance:** Kevin, Zhang, Laurie, Neqqash, Brandon, Yvon, Han, Rami  
+
+**Location:** H431  
+
 
 Discussion:
 - New team members introdcued
