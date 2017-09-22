@@ -14,12 +14,11 @@ All online discussions are done through Slack. The following is a summary of wha
 - Tasks/goal of the project were reintroduced to the new team members
 - 4 people for front end and 4 people for back end
 - droplet was set on digital ocean by kevin
-  - info: IP : 138.197.154.116
-          usernames: kevin, brandon, yvann, han, laurie, liyuan, neqqash, rami  
-            
-          passwords: ChuckNorris420 (for everyone)
-  - can SSH into the droplet:  USERNAME@138.197.154.116
-                               ChuckNorris420
+  - info: IP : 138.197.154.116  
+          usernames: kevin, brandon, yvann, han, laurie, liyuan, neqqash, rami      
+          passwords: ChuckNorris420 (for everyone)  
+  - can SSH into the droplet:  USERNAME@138.197.154.116  
+                               ChuckNorris420  
   - Domain is pointed to droplet
 - Backend was commenced by Brandon, tutorial was made on how to setup the local environment
 - Seperate repo was made for backend
