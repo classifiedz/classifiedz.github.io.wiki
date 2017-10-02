@@ -1,8 +1,8 @@
 
-Date: October 2, 2017
-Time: 1:10pm - 2:30pm
-Attendance: Kevin, Zhang, Laurie, Neqqash, Brandon, Yvann, Han
-Location: H806
+- Date: October 2, 2017
+- Time: 1:10pm - 2:30pm
+- Attendance: Kevin, Zhang, Laurie, Neqqash, Brandon, Yvann, Han
+- Location: H806
 
 Discussion:
 
