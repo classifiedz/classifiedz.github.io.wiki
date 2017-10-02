@@ -4,8 +4,7 @@
 - Attendance: Kevin, Zhang, Laurie, Neqqash, Brandon, Yvann, Han
 - Location: H806
 
-Discussion:
-
+##### Discussion:
 * We, as a team agreed on using template no2(https://gyazo.com/7ac34cafeac78017e20e9b22a79ff6fb)
 * Zhang was assigned on issue #63 (Fix the yellow hover for better readability).
 * Yvann was assigned to issue #68, #69, #70 (Adding categories and subcategories).
