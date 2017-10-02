@@ -13,4 +13,6 @@ Discussion:
 * Feedback was given by the team: more features to be added, HTML/CSS attributes were suggested
 
 ### Goals for Sprint #3:
-
+* Have functioning categories
+* Profile page set up
+* Search from the Navbar
