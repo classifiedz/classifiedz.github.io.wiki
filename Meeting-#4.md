@@ -15,3 +15,4 @@
 * Have functioning categories
 * Profile page set up
 * Search from the Navbar
+* Page layout for the individual ad page
