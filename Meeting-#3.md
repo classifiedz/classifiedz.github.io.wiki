@@ -1,8 +1,8 @@
-Meeting #3
-Date: September 22, 2017
-Time: 3:10pm - 4:25pm
-Attendance: Kevin, Brandon, Laurie, Han, Yvon, Rami, Zhang & Neqqash
-Location: H627
+Meeting #3  
+Date: September 22, 2017  
+Time: 3:10pm - 4:25pm  
+Attendance: Kevin, Brandon, Laurie, Han, Yvon, Rami, Zhang & Neqqash  
+Location: H627  
 - Discussed TA's feedback
    - More commits by each team member
    - More issues
