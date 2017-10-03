@@ -4,10 +4,9 @@ Time: 3:10pm - 4:18pm
 Attendance: Kevin, Brandon, Laurie, Han, Yvan, Rami, Zhang & Neqqash  
 Location: H627  
 
--discussed user story
-    - how to do it
-    - what to do it on
-
+- discussed user story  
+    - how to do it  
+    - what to do it on  
 - Start implementing Subcategories  **(HIGH PRIORITY)**  
      - Categories: Electronic's, vehicles, Home appliances/furniture  
 - More issues should be created by the team (the more issues you find the better the outcome)  
