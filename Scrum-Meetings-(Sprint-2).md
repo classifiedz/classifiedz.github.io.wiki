@@ -1,4 +1,4 @@
-**Scrum Meeting #1  **
+**Scrum Meeting #1**  
 Date: September 28th, 2017  
 Time: 1:10pm - 1:35pm  
 
