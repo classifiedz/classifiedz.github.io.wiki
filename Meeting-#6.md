@@ -1,5 +1,5 @@
 * Date: October 6, 2017
-* Time: 3:05pm - 3:30pm
+* Time: 3:05pm - 3:35pm
 * Attendance: Kevin, Brandon, Laurie, Han, Yvan, Rami, Zhang & Neqqash
 * Location: H627
 
