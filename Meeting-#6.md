@@ -11,6 +11,7 @@ Review about how the commits and work distribution should be done.
 * Zhang and Han were assigned to work on the profile page and Kevin and Laurie, the reviewers.
 * Brandon fixed the categories related issues.
 * Laurie was assigned to work on the individual ad page.
+* Neqqash is assigned to the login page
 
 ### High Priority
 * Profile page
