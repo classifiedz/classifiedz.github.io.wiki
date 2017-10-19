@@ -2,7 +2,7 @@ Online Meetings (Conferences, online discussions) throughout Sprint 2 - Sprint 3
 
 The following are summaries of what was discussed during the Online Conferences and discussions.  
 All discussions were done through slack and Conferences were done through Skype. 
-** Everyone's schedule being tight because of midterms, more meetings were done online as everyone was not able to attend in person meetings.**  
+**Everyone's schedule being tight because of midterms, more meetings were done online as everyone was not able to attend in person meetings.**    
 
 - Liyuan and Han working on profile page  
     - Kept updating team with issues, and changes made  
@@ -16,7 +16,7 @@ All discussions were done through slack and Conferences were done through Skype.
 - When reviewing pull requests  
     - comment about why the code was changed not only what it does  
 - Login/registration enhancement was proposed  
-    - will be implemented later, ** low priority **  
+    - will be implemented later, **low priority**     
 - All changes were added to the website  
 - Burndown chart discussion  
     - What to compare ideal time with  
