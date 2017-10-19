@@ -1,7 +1,7 @@
 Online Meetings (Conferences, online discussions) throughout Sprint 2 - Sprint 3
 
 The following are summaries of what was discussed during the Online Conferences and discussions.  
-All discussions were done through slack and Conferences were done through Skype. 
+All discussions were done through slack and Conferences were done through Skype.   
 **Everyone's schedule being tight because of midterms, more meetings were done online as everyone was not able to attend in person meetings.**    
 
 - Liyuan and Han working on profile page  
