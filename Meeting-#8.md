@@ -1,4 +1,4 @@
-**Meeting #9**
+**Meeting #8**
 
 Date: October 19, 2017  
 Time: 3:30pm - 6:15pm  
