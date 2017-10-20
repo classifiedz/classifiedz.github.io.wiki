@@ -11,3 +11,4 @@ Grading: https://docs.google.com/spreadsheets/d/1-6pouewDLlBezv0u-LXX7-ePgH9LZYR
 - [ ] Create Account : Email Activation Link
 - [ ] Comments/Blog Under Ads
 - [ ] User/Seller Reviews
+- [ ] Edit Profile Change Password
