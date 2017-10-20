@@ -1,5 +1,4 @@
-### Issue title should be in the form:
-[Task] Title for #story
+Issue title should be in the form: **[Task] Title for #story**
 
 ---  
 
