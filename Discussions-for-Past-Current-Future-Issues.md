@@ -1,16 +1,16 @@
 ## Future Issues to Create  
 
-- [ ] pagination  
-- [ ] tooltip popup  
-- [ ] ~404 page~  
-- [ ] search within category  
-- [ ] card functionality (email on profile page)  
-- [ ] ~Card Columns L -> R not Top to Bottom~
-- [ ] ~profile/store page merged together~  
-- [ ] ~Your Store : Delete Ads~
-- [ ] ~Create Account : Email Activation Link~
+- [X] pagination  
+- [X] 404 page  
+- [X] search within category  
+- [X] card functionality (email on profile page)  
+- [X] Card Columns L -> R not Top to Bottom  
+- [X] profile/store page merged together  
+- [X] Your Store : Delete Ads  
+- [X] Create Account : Email Activation Link  
+- [X] User/Seller Reviews
 - [ ] Comments/Blog Under Ads
-- [ ] User/Seller Reviews
+- [ ] tooltip popup what was this for again???  
 - [ ] Edit Profile Change Password
-- [ ] Refactoring
-- [ ] More Refactoring
+- [X] ~Refactoring~
+- [X] ~More Refactoring~
