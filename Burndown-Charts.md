@@ -3,3 +3,4 @@ Link to [Google Sheets](https://docs.google.com/spreadsheets/d/1NoJsbVXXRKU33B8p
 ![Burndown Chart Sprint 4](https://docs.google.com/spreadsheets/d/e/2PACX-1vTXbsSeh9q6LjKTikebqGQBSAcBu8VywIonz5t-EGxPzMbV7BUSjh4BPEmQsv9v32b2oUS0g-m2X0t7/pubchart?oid=2115303054&format=image)  
 ![Burndown Chart Sprint 5](https://docs.google.com/spreadsheets/d/e/2PACX-1vTXbsSeh9q6LjKTikebqGQBSAcBu8VywIonz5t-EGxPzMbV7BUSjh4BPEmQsv9v32b2oUS0g-m2X0t7/pubchart?oid=1968915207&format=image)  
 ![Burndown Chart Sprint 6](https://docs.google.com/spreadsheets/d/e/2PACX-1vTXbsSeh9q6LjKTikebqGQBSAcBu8VywIonz5t-EGxPzMbV7BUSjh4BPEmQsv9v32b2oUS0g-m2X0t7/pubchart?oid=1330415012&format=image) 
+![Burndown Chart Sprint 7](https://docs.google.com/spreadsheets/d/e/2PACX-1vTXbsSeh9q6LjKTikebqGQBSAcBu8VywIonz5t-EGxPzMbV7BUSjh4BPEmQsv9v32b2oUS0g-m2X0t7/pubchart?oid=1037997154&format=image)
