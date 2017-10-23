@@ -1,4 +1,4 @@
-Issue title should be in the form: **[Task] Title**
+Issue: **[Task] Title**
 
 ---  
 
