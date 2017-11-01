@@ -62,7 +62,7 @@ _example:_
 	- `$ php composer.phar install`
 	- `$ php artisan migrate:refresh --seed`
 	- `$ php artisan serve --host 192.168.64.2` This should be the sam IP you see in XAMPP
-5. In your browser go to `http://192.168.64.2:8000` :simple_smile::clap:
+5. In your browser go to `http://192.168.64.2:8000` :smile::clap:
 
 ---  
 ## How to Add New Rows to the database (OSX) 
