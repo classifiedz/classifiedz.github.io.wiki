@@ -41,6 +41,8 @@
 
 ## [User Story 7: Functioning Search Bar](https://github.com/classifiedz/classifiedz.github.io/issues/81)
 - [ ]  Searched words should be matched to titles, descriptions, and categories
+- [ ]  Results should be displayed on a page
+- [ ]  Most relevant searches should be displayed first (matching title first, matching description next...)
 
 ## [User Story 8: Edit Profile Page](https://github.com/classifiedz/classifiedz.github.io/issues/71)
 - [ ]  Username must remain unique
@@ -48,19 +50,26 @@
 - [ ]  Changes made to account settings should hold after logging out
 
 ## [User Story 9: Search Specific to Categories](https://github.com/classifiedz/classifiedz.github.io/issues/176)
-- [ ]  All searches made within a category will only show results from said category
+- [ ]  A search should be able to filtered by category
+- [ ]  Filter options should be relevant to the search results
+- [ ]  When a filter is clicked, it should return results relevant to that category
 
 ## [User Story 10: Customer and User Reviews](https://github.com/classifiedz/classifiedz.github.io/issues/178)
-- [ ] 
+- [ ] When visiting a user/seller store, review should be viewable and clickable (77% 👍 33% 👎 (203 reviews))
+- [ ] Only a logged in user can click a review
+- [ ] Clicking a review will update the database thus, the ratio % as well.
+
 
 ## [User Story 11: Pagination](https://github.com/classifiedz/classifiedz.github.io/issues/177)
-- [ ]  After a new ad is posted, posts should be pushed to further pages to maintain the 15 post maximum.
+- [ ] After a new ad is posted, posts should be pushed to further pages to maintain the 15 post maximum.
 
 ## [User Story 12: Product Comment Section](https://github.com/classifiedz/classifiedz.github.io/issues/183)
-- [ ]  Comments must be able to be seen by all users
+- [ ] Comments must be able to be seen by all users
 
 ## [User Story 13: Contacting Seller](https://github.com/classifiedz/classifiedz.github.io/issues/175)
-- [ ]  
+- [ ] A contact seller button should be present on an ad page
+- [ ] A contact user button should be present on an profile page
+- [ ] Once the contact button is clicked it will open an email
 
 ## [User Story 14: User Store](https://github.com/classifiedz/classifiedz.github.io/issues/161)
 - [ ]  Ads displayed must be specific to the seller
