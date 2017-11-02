@@ -3,7 +3,6 @@
 - [ ]  Username must be unique
 - [ ]  Email must hold the right format to be accepted (@email.com)
 - [ ]  Password and password confirmation must match
-
 ## [User Story 2: Login](https://github.com/classifiedz/classifiedz.github.io/issues/7)
 - [ ]  Must be a registered account (email)
 - [ ]  Password must correspond to the account
