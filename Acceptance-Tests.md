@@ -1,3 +1,19 @@
+## Quick Links
+[User Story 1: Registration](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-1-registration)  
+[User Story 2: Login](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-2-login)  
+[User Story 3: Password and Login Security](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-3-password-and-login-security) 
+[User Story 4: Post Ad Page](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-4-post-ad-page)  
+[User Story 5: Categories and Sub-Categories](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-5-categories-and-sub-categories)  
+[User Story 6: Individual AdPage](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-6-individual-adpage)  
+[User Story 7: Functioning Search Bar](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-7-functioning-search-bar)  
+[User Story 8: Edit Profile Page](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-8-edit-profile-page)  
+[User Story 9: Search Specific to Categories](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-9-search-specific-to-categories)  
+[User Story 10: Customer and User Reviews](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-10-customer-and-user-reviews)  
+[User Story 11: Pagination](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-11-pagination)  
+[User Story 12: Product Comment Section](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-12-product-comment-section)  
+[User Story 13: Contacting Seller](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-13-contacting-seller)  
+[User Story 14: User Store](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-14-user-store)  
+
 ## [User Story 1: Registration](https://github.com/classifiedz/classifiedz.github.io/issues/8)
 - [ ]  All fields must be filled out
 - [ ]  Username must be unique
