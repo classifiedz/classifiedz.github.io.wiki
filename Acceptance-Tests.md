@@ -1,3 +1,4 @@
+Acceptance Tests [Doc](https://docs.google.com/document/d/1mauewBbQDy8U0MENfViHTCGAJ8reBYv_94si1x00zw4/edit?usp=sharing)
 ## Quick Links
 [User Story 1: Registration](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-1-registration)  
 [User Story 2: Login](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-2-login)  
