@@ -1,24 +1,52 @@
-## User Story 1
-- [ ]  
-- [ ]  
+## [User Story 1: Registration](https://github.com/classifiedz/classifiedz.github.io/issues/8)
+- [ ]  All fields must be filled out
+- [ ]  Username must be unique
+- [ ]  Email must hold the right format to be accepted (@email.com)
+- [ ]  Password and password confirmation must match
+
+## [User Story 2: Login](https://github.com/classifiedz/classifiedz.github.io/issues/7)
+- [ ]  Must be a registered account (email)
+- [ ]  Password must correspond to the account
+
+## [User Story 3: Password and Login Security](https://github.com/classifiedz/classifiedz.github.io/issues/48)
+- [ ]  Password must contain 6 characters
+- [ ]  Password must contain at least one capital letter
+- [ ]  Password must contain at least one number
+- [ ]  Password must contain at least one symbol
+
+## [User Story 4: Post Ad Page](https://github.com/classifiedz/classifiedz.github.io/issues/9)
+- [ ]  All fields must be filled, including a picture
+- [ ]  Ad must appear on the homepage after submission
+
+## [User Story 5: Categories and Sub-Categories](https://github.com/classifiedz/classifiedz.github.io/issues/50)
+- [ ]  All ads should be found in their rightful category when a specified search is done through "browse"
+
+## [User Story 6: Individual AdPage](https://github.com/classifiedz/classifiedz.github.io/issues/83)
+- [ ]  Clicked ads should lead to their own individual ad page with all the correct information pertaining to the ad.
+
+## [User Story 7: Functioning Search Bar](https://github.com/classifiedz/classifiedz.github.io/issues/81)
+- [ ]  Searched words should be matched to titles, descriptions, and categories
+
+## [User Story 8: Edit Profile Page](https://github.com/classifiedz/classifiedz.github.io/issues/71)
+- [ ]  Username must remain unique
+- [ ]  New email must be valid (valid@email.com)
+- [ ]  Changes made to account settings should hold after logging out
+
+## [User Story 9: Search Specific to Categories](https://github.com/classifiedz/classifiedz.github.io/issues/176)
+- [ ]  All searches made within a category will only show results from said category
+
+## [User Story 10: Customer and User Reviews](https://github.com/classifiedz/classifiedz.github.io/issues/178)
+- [ ] 
+
+## [User Story 11: Pagination](https://github.com/classifiedz/classifiedz.github.io/issues/177)
+- [ ]  After a new ad is posted, posts should be pushed to further pages to maintain the 15 post maximum.
+
+## [User Story 12: Product Comment Section](https://github.com/classifiedz/classifiedz.github.io/issues/183)
+- [ ]  Comments must be able to be seen by all users
+
+## [User Story 13: Contacting Seller](https://github.com/classifiedz/classifiedz.github.io/issues/175)
 - [ ]  
 
-## User Story 2
-- [ ]  
-- [ ]  
-- [ ]  
-
-## User Story 3
-- [ ]  
-- [ ]  
-- [ ]  
-
-## User Story 4
-- [ ]  
-- [ ]  
-- [ ]  
-
-## User Story 5
-- [ ]  
-- [ ]  
-- [ ]  
+## [User Story 14: User Store](https://github.com/classifiedz/classifiedz.github.io/issues/161)
+- [ ]  Ads displayed must be specific to the seller
+- [ ]  The seller must be able to delete ads and have them no longer appear on the site
