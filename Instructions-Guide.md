@@ -101,6 +101,7 @@ These instructions take into assumption that you have already created an HTML pa
 5. Navigate to `htdocs/classidiedz.github.io/routes/web.php`
 	- Here you will crea your **route**:
 	- `Route::get('/pageName', 'PageController@pageName');`
+6. Missing a step here on adding [how to pass data into a view](https://laravel.com/docs/5.5/views#passing-data-to-views)
 6. Now you can create references in your html to your page from anywhere like this:
 	- `href="/PageName"` not ~~`href="/PageName.blade.php"`~~
 	- note that we never used file extensions through this guide.
