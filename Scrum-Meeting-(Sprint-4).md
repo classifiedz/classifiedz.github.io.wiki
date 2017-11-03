@@ -23,3 +23,4 @@ Attendance: Kevin, Neqqash, Laurie, Rami, Han, Liyuan, Yvan & Brandon
         - if not then push them back to sprint 5  
 - Focus of this sprint was to ensure Coding style and quality, as well as testing  
    - make sure those are being conducted  
+- Burn down chart not looking good....
