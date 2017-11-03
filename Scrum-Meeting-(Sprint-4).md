@@ -1,4 +1,4 @@
-**Scrum meeting #3**  
+**Scrum meeting #4**  
 
 Date: November 1, 2017  
 Time: 1:25pm - 1:47pm  
@@ -10,7 +10,7 @@ Attendance: Kevin, Neqqash, Laurie, Rami, Han, Liyuan, Yvan & Brandon
    -i.e) no redundant coding  
 - Issues are still open, get to them ASAP  
 
-**Scrum meeting #4**  
+**Scrum meeting #5**  
 
 Date: November 2, 2017  
 Time: 4:15pm - 4:36pm  
