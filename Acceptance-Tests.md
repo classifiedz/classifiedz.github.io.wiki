@@ -56,16 +56,21 @@ Acceptance Tests [Doc](https://docs.google.com/document/d/1mauewBbQDy8U0MENfViHT
 - [ ]  When a filter is clicked, it should return results relevant to that category
 
 ## [User Story 10: Customer and User Reviews](https://github.com/classifiedz/classifiedz.github.io/issues/178)
-- [ ] When visiting a user/seller store, review should be viewable and clickable (77% 👍 33% 👎 (203 reviews))
-- [ ] Only a logged in user can click a review
+- [ ] When visiting a user/seller store, review should be seen and clickable (77% 👍 33% 👎 (203 reviews))
+- [ ] If a user is not loged in and clicks on a review, the log in screen should show up.
 - [ ] Clicking a review will update the database thus, the ratio % as well.
 
 
 ## [User Story 11: Pagination](https://github.com/classifiedz/classifiedz.github.io/issues/177)
 - [ ] After a new ad is posted, posts should be pushed to further pages to maintain the 15 post maximum.
+- [ ] Clicking previous/next goes to the previous/next page respectively
+- [ ] Clicking a page # goes to the desired page #
+- [ ] Clicking next/previous when at the end/beginning respectively should do nothing.
 
 ## [User Story 12: Product Comment Section](https://github.com/classifiedz/classifiedz.github.io/issues/183)
 - [ ] Comments must be able to be seen by all users
+- [ ] Only a logged in user can leave a comment
+- [ ] If a user tries to leave a comment and is not loged in, they should be redirected to the login page
 
 ## [User Story 13: Contacting Seller](https://github.com/classifiedz/classifiedz.github.io/issues/175)
 - [ ] A contact seller button should be present on an ad page
