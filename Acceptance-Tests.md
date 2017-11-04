@@ -80,3 +80,7 @@ Acceptance Tests [Doc](https://docs.google.com/document/d/1mauewBbQDy8U0MENfViHT
 ## [User Story 14: User Store](https://github.com/classifiedz/classifiedz.github.io/issues/161)
 - [ ]  Ads displayed must be specific to the seller
 - [ ]  The seller must be able to delete ads and have them no longer appear on the site
+
+## [User Story 15: Horizontal Card Layout](https://github.com/classifiedz/classifiedz.github.io/issues/161)
+- [ ]  Ads displayed must be from left to right, and no longer top to bottom.
+- [ ]  All pages must use the same layout across the website
