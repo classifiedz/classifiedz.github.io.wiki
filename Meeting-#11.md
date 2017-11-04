@@ -13,7 +13,7 @@ Location: H623
    - Good job using waffle  
 - Make an option to hide user comments under ad's  
 - Search functionality is okay  
-- For **Sprint 5: ** 
+- For **Sprint 5**:  
    - Close up all issues  
    - User rating  
    - Quality of the code + styling enforced  
