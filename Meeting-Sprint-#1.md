@@ -1,4 +1,4 @@
-**Meeting #1: **
+**Meeting #1:**
 
 Date: September 15th, 2017   
 Attendance: Liyuan, Kevin, Brandon, Laurie, Neqqash, Yvann, Rami (Skype)   
@@ -28,7 +28,7 @@ Discussion:
 - Discussed plans for next sprint: Features  
 
 
-**Meeting #2**
+**Meeting #2:**
 
 Date: September 20, 2017  
 Time: 11:25am - 12:06pm  
