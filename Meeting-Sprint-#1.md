@@ -1,4 +1,4 @@
-**Meeting #1: ** 
+**Meeting #1: **
 
 Date: September 15th, 2017   
 Attendance: Liyuan, Kevin, Brandon, Laurie, Neqqash, Yvann, Rami (Skype)   
