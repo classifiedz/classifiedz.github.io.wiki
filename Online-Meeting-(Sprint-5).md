@@ -1,7 +1,6 @@
 Online Meetings (Conferences, online discussions) throughout Sprint 4 - Sprint 5  
 
-The following are summaries of what was discussed during the Online Conferences and discussions.   
-All discussions were done through slack and Conferences were done through Skype.  
+The following are summaries of what was discussed during the Online Conferences and discussions. All discussions were done through slack and Conferences were done through Skype.   
 
 - Rami completed 404 page  
     - should be up and running  
