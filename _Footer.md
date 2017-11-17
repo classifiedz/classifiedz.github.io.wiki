@@ -1,0 +1,1 @@
+__"None of us is as smart as all of us."__ _--Ken Blanchard_
