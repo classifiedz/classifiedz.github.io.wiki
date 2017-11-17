@@ -15,7 +15,7 @@ Acceptance Tests [Doc](https://docs.google.com/document/d/1mauewBbQDy8U0MENfViHT
 [User Story 13: Contacting Seller](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-13-contacting-seller)  
 [User Story 14: User Store](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-14-user-store)  
 [User Story 15: Horizontal Card Layout](https://github.com/classifiedz/classifiedz.github.io/wiki/Acceptance-Tests#user-story-15-horizontal-card-layout)  
-
+[User Story 16: Edit Ad]()  
 ## [User Story 1: Registration](https://github.com/classifiedz/classifiedz.github.io/issues/8)
 - [ ]  All fields must be filled out
 - [ ]  Username must be unique
@@ -85,3 +85,8 @@ Acceptance Tests [Doc](https://docs.google.com/document/d/1mauewBbQDy8U0MENfViHT
 ## [User Story 15: Horizontal Card Layout](https://github.com/classifiedz/classifiedz.github.io/issues/159)
 - [ ]  Ads displayed must be from left to right, and no longer top to bottom.
 - [ ]  All pages must use the same layout across the website
+
+## [User Story 16: Edit Ad](https://github.com/classifiedz/classifiedz.github.io/issues/194)
+- [ ] Edit ad page
+- [ ] Successfully edit the ad
+- [ ] Cancel update ad
